@@ -6,8 +6,12 @@ Database: 1.0
 
 Current State of Project:
 > Website Running
+
 > Calendar Running
+
 > Database Uplink Connected
+
 > Database Write Permissions Failed
+
 > Database Update Failed
 
